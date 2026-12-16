@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T03:47:15Z",
+  "generatedAt": "2026-12-16T18:59:08Z",
   "sources": {
     "mlh": {
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T03:47:15Z",
+      "lastSuccessAt": "2026-12-16T18:59:08Z",
       "activeCount": 24
     },
     "zooniverse": {
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T03:47:15Z",
-      "activeCount": 73
+      "lastSuccessAt": "2026-12-16T18:59:08Z",
+      "activeCount": 72
     }
   },
   "opportunities": [
@@ -35,7 +35,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://boilermake.org/",
       "eventDate": "2027-01-22",
@@ -95,7 +95,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://mchacks.ca/",
       "eventDate": "2027-01-16",
@@ -110,7 +110,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://nwhacks.io/",
       "eventDate": "2027-01-16",
@@ -260,7 +260,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://sbhacks.com/",
       "eventDate": "2027-01-09",
@@ -335,7 +335,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://itstechnova.org/",
       "eventDate": "2027-01-22",
@@ -365,7 +365,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.hoyahacks.com/",
       "eventDate": "2027-01-22",
@@ -440,7 +440,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://makeathon9.mlsctiet.com/",
       "eventDate": "2027-01-30",
@@ -485,7 +485,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://ellehacks.com/",
       "eventDate": "2027-01-29",
@@ -500,7 +500,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://hackbu.org/",
       "eventDate": "2027-01-30",
@@ -620,7 +620,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://uofthacks.com/",
       "eventDate": "2027-01-15",
@@ -635,7 +635,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://techacks.tech",
       "eventDate": "2027-01-15",
@@ -665,7 +665,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://defy.daocommunity.in",
       "eventDate": "2027-01-09",
@@ -800,7 +800,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://2027.uottahack.ca/",
       "eventDate": "2027-01-15",
@@ -890,7 +890,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://th27.tamuhack.org/",
       "eventDate": "2027-01-30",
@@ -1010,7 +1010,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://qhacks.io",
       "eventDate": "2027-01-29",
@@ -1095,12 +1095,27 @@
       "highSchool": false
     },
     {
+      "id": "live-mlh-8b5aad7656440ef46df8",
+      "title": "RoseHack",
+      "provider": "mlh",
+      "source": "https://www.mlh.com/seasons/2027/events",
+      "checked": "2026-12-16",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
+      "active": true,
+      "url": "https://rosehackucr.com/",
+      "eventDate": "2027-01-30",
+      "endDate": "2027-01-31",
+      "format": "Local",
+      "location": "Riverside, California, US",
+      "highSchool": false
+    },
+    {
       "id": "live-mlh-8caad4b5aa21a47dc2e1",
       "title": "HackHive",
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.hackhive.ca/",
       "eventDate": "2027-01-29",
@@ -1430,7 +1445,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://hackcanada.org",
       "eventDate": "2027-01-08",
@@ -1626,7 +1641,7 @@
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
       "sourceCheckedAt": "2026-12-16T03:47:15Z",
-      "active": true,
+      "active": false,
       "url": "https://code-4-change.com/",
       "eventDate": "2027-01-30",
       "endDate": "2027-01-31",
@@ -1640,7 +1655,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.qwerhacks.com/",
       "eventDate": "2027-01-16",
@@ -1730,7 +1745,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://hackbi.org/",
       "eventDate": "2027-01-16",
@@ -1760,7 +1775,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.deltahacks.com/",
       "eventDate": "2027-01-09",
@@ -1835,7 +1850,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://datahacks.ds3ucsd.com",
       "eventDate": "2027-01-16",
@@ -1880,7 +1895,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.shehacks.ca/",
       "eventDate": "2027-01-08",
@@ -1985,7 +2000,7 @@
       "provider": "mlh",
       "source": "https://www.mlh.com/seasons/2027/events",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://leedshack.com/",
       "eventDate": "2027-01-30",
@@ -2053,7 +2068,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/zooniverse/gravity-spy",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/zooniverse/gravity-spy",
       "tags": [
@@ -2068,7 +2083,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/md68135/notes-from-nature-terrestrial-parasite-tracker",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/md68135/notes-from-nature-terrestrial-parasite-tracker",
       "tags": [
@@ -2085,7 +2100,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/reinforce/new-particle-search-at-cern",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/reinforce/new-particle-search-at-cern",
       "tags": [
@@ -2103,7 +2118,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/andreavarela89/iguanas-from-above",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/andreavarela89/iguanas-from-above",
       "tags": [
@@ -2121,7 +2136,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/msbrhonclif/science-scribbler-placenta-profiles",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/msbrhonclif/science-scribbler-placenta-profiles",
       "tags": [
@@ -2157,7 +2172,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/jeyhansk/redshift-wrangler",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/jeyhansk/redshift-wrangler",
       "tags": [
@@ -2179,7 +2194,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/marek-slipski/cloudspotting-on-mars",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/marek-slipski/cloudspotting-on-mars",
       "tags": [
@@ -2199,7 +2214,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/victorav/spyfish-aotearoa",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/victorav/spyfish-aotearoa",
       "tags": [
@@ -2220,7 +2235,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/cobalt-lensing/black-hole-hunters",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/cobalt-lensing/black-hole-hunters",
       "tags": [
@@ -2234,7 +2249,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/mhnc-dot-up/dear-monsieur-sampaio-dot-dot-dot",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/mhnc-dot-up/dear-monsieur-sampaio-dot-dot-dot",
       "tags": [
@@ -2266,7 +2281,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/ollibruuh/frog-find",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/ollibruuh/frog-find",
       "tags": [
@@ -2303,7 +2318,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/printmigrationnetwork/print",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/printmigrationnetwork/print",
       "tags": [
@@ -2322,7 +2337,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/matteocrismani/cloudspotting-on-mars-shapes",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/matteocrismani/cloudspotting-on-mars-shapes",
       "tags": [
@@ -2342,7 +2357,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/jberkhei/gravity-wave-zoo",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/jberkhei/gravity-wave-zoo",
       "tags": [
@@ -2393,7 +2408,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/amylien/burst-chaser",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/amylien/burst-chaser",
       "tags": [
@@ -2430,7 +2445,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/icecubeobservatory/name-that-neutrino",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/icecubeobservatory/name-that-neutrino",
       "tags": [
@@ -2459,7 +2474,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/fulsdavid/the-daily-minor-planet",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/fulsdavid/the-daily-minor-planet",
       "tags": [
@@ -2494,7 +2509,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/tkillestein/kilonova-seekers",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/tkillestein/kilonova-seekers",
       "tags": [
@@ -2547,7 +2562,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/teolixx/sunspot-detectives",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/teolixx/sunspot-detectives",
       "tags": [
@@ -2565,7 +2580,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/meteonetwork/redata",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/meteonetwork/redata",
       "tags": [
@@ -2619,7 +2634,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/creisdorf/savanna-spy-sound",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/creisdorf/savanna-spy-sound",
       "tags": [
@@ -2634,7 +2649,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/benjamin-dot-richards/oceaneyes",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/benjamin-dot-richards/oceaneyes",
       "tags": [
@@ -2654,7 +2669,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/gregtroiani/cosmic-collisions",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/gregtroiani/cosmic-collisions",
       "tags": [
@@ -2680,7 +2695,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/md68135/notes-from-nature-cas-plants-to-pixels",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/md68135/notes-from-nature-cas-plants-to-pixels",
       "tags": [
@@ -2716,7 +2731,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/astro-lab-ncmns/spiral-graph-cluster-buster",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/astro-lab-ncmns/spiral-graph-cluster-buster",
       "tags": [
@@ -2756,7 +2771,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/md68135/notes-from-nature-ranges-mammal-traits-from-western-north-america",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/md68135/notes-from-nature-ranges-mammal-traits-from-western-north-america",
       "tags": [
@@ -2830,7 +2845,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/zooniverse/snapshot-wisconsin",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/zooniverse/snapshot-wisconsin",
       "tags": [
@@ -2847,7 +2862,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/zhrandell/kelp-quest-seattle-aquarium",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/zhrandell/kelp-quest-seattle-aquarium",
       "tags": [
@@ -2894,7 +2909,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/met-rhonda/irish-weather-rescue",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/met-rhonda/irish-weather-rescue",
       "tags": [
@@ -2912,7 +2927,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/zooniverse/radio-meteor-zoo",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/zooniverse/radio-meteor-zoo",
       "tags": [
@@ -2934,7 +2949,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/tbutrum/overlap-zoo",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/tbutrum/overlap-zoo",
       "tags": [
@@ -2955,7 +2970,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/aprajita/space-warps-esa-euclid",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/aprajita/space-warps-esa-euclid",
       "tags": [
@@ -2976,7 +2991,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/american-prairie/cameras-for-conservation",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/american-prairie/cameras-for-conservation",
       "tags": [
@@ -2995,7 +3010,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/hannah-dot-slesinski/chirp-check",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/hannah-dot-slesinski/chirp-check",
       "tags": [
@@ -3017,7 +3032,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/bofosubamfo/ghanaphenopulse",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/bofosubamfo/ghanaphenopulse",
       "tags": [
@@ -3061,7 +3076,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/healion90/weather-archive-africa",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/healion90/weather-archive-africa",
       "tags": [
@@ -3105,7 +3120,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/zooniverse/chicago-wildlife-watch",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/zooniverse/chicago-wildlife-watch",
       "tags": [
@@ -3121,7 +3136,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/skeogh17/snail-scribe-archive",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/skeogh17/snail-scribe-archive",
       "tags": [
@@ -3143,7 +3158,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/orionnau/rubin-comet-catchers",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/orionnau/rubin-comet-catchers",
       "tags": [
@@ -3168,7 +3183,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/londonhogwatch/london-hogwatch",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/londonhogwatch/london-hogwatch",
       "tags": [
@@ -3240,7 +3255,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/wildintel/european-camera-trap-project",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/wildintel/european-camera-trap-project",
       "tags": [
@@ -3275,7 +3290,7 @@
       "source": "https://www.zooniverse.org/projects/blerdapprentice/e-i-e-i-o-no",
       "checked": "2026-12-16",
       "sourceCheckedAt": "2026-12-16T03:47:15Z",
-      "active": true,
+      "active": false,
       "url": "https://www.zooniverse.org/projects/blerdapprentice/e-i-e-i-o-no",
       "tags": [
         "agriculture",
@@ -3290,7 +3305,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/hlochner/compost-critters",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/hlochner/compost-critters",
       "tags": [
@@ -3310,7 +3325,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/artifact-pipeline/artifact-inspector",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/artifact-pipeline/artifact-inspector",
       "tags": [
@@ -3343,7 +3358,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/drkellie/wildlife-recovery-count",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/drkellie/wildlife-recovery-count",
       "tags": [
@@ -3391,7 +3406,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/vitorms/looking-for-strange-galaxies",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/vitorms/looking-for-strange-galaxies",
       "tags": [
@@ -3406,7 +3421,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/md68135/notes-from-nature-natural-history-at-rom-revealed",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/md68135/notes-from-nature-natural-history-at-rom-revealed",
       "tags": [
@@ -3439,7 +3454,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/muse-trento/floradiva",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/muse-trento/floradiva",
       "tags": [
@@ -3516,7 +3531,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/md68135/notes-from-nature-putting-biodiversity-on-the-map",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/md68135/notes-from-nature-putting-biodiversity-on-the-map",
       "tags": [
@@ -3533,7 +3548,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/fwc/florida-wildlife-watch",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/fwc/florida-wildlife-watch",
       "tags": [
@@ -3552,7 +3567,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/alicemead/planetary-response-network-flood-monitoring-2026",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/alicemead/planetary-response-network-flood-monitoring-2026",
       "tags": [
@@ -3588,7 +3603,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/tdonlon/galaxy-zoo-what-the-shell",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/tdonlon/galaxy-zoo-what-the-shell",
       "tags": [
@@ -3631,7 +3646,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/mhbennett43/wet-or-dry-oklahoma-stream-watch",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/mhbennett43/wet-or-dry-oklahoma-stream-watch",
       "tags": [
@@ -3647,7 +3662,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/akpiper11/the-lessons-of-stories",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/akpiper11/the-lessons-of-stories",
       "tags": [
@@ -3669,7 +3684,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/citizenarchives/naturalist-letters",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/citizenarchives/naturalist-letters",
       "tags": [
@@ -3685,7 +3700,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/stephenresearch/beluga-bits",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/stephenresearch/beluga-bits",
       "tags": [
@@ -3732,7 +3747,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/profdrrogerlouismartinez-davila/deciphering-secrets-unlocking-the-manuscripts-of-medieval-spain",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/profdrrogerlouismartinez-davila/deciphering-secrets-unlocking-the-manuscripts-of-medieval-spain",
       "tags": [
@@ -3755,7 +3770,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/zookeeper/galaxy-zoo",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/zookeeper/galaxy-zoo",
       "tags": [
@@ -3770,7 +3785,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/forestis/cedar-creek-eyes-on-the-wild",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/forestis/cedar-creek-eyes-on-the-wild",
       "tags": [
@@ -3801,7 +3816,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/watchablewildlife/nebraska-wildlife-watch",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/watchablewildlife/nebraska-wildlife-watch",
       "tags": [
@@ -3837,7 +3852,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/mbarrierz/monkey-health-explorer",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/mbarrierz/monkey-health-explorer",
       "tags": [
@@ -3855,7 +3870,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/penguintom79/penguin-watch",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/penguintom79/penguin-watch",
       "tags": [
@@ -3875,7 +3890,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/ajnorton/superwasp-variable-stars",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/ajnorton/superwasp-variable-stars",
       "tags": [
@@ -3894,7 +3909,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/orionnau/active-asteroids",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/orionnau/active-asteroids",
       "tags": [
@@ -3917,7 +3932,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/crea-mont-blanc/wild-mont-blanc",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/crea-mont-blanc/wild-mont-blanc",
       "tags": [
@@ -3950,7 +3965,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/embeller/offal-wildlife-watching",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/embeller/offal-wildlife-watching",
       "tags": [
@@ -3968,7 +3983,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/sandiegozooglobal/wildwatch-burrowing-owl",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/sandiegozooglobal/wildwatch-burrowing-owl",
       "tags": [
@@ -3989,7 +4004,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/sassydumbledore/chimp-and-see",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/sassydumbledore/chimp-and-see",
       "tags": [
@@ -4005,7 +4020,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess",
       "tags": [
@@ -4022,7 +4037,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/bcosentino/squirrelmapper",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/bcosentino/squirrelmapper",
       "tags": [
@@ -4047,7 +4062,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/ssilverberg/disk-detective",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/ssilverberg/disk-detective",
       "tags": [
@@ -4063,7 +4078,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/kelseyswieca/plankton-portal",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/kelseyswieca/plankton-portal",
       "tags": [
@@ -4080,7 +4095,7 @@
       "provider": "zooniverse",
       "source": "https://www.zooniverse.org/projects/md68135/notes-from-nature-southeastern-us-biodiversity",
       "checked": "2026-12-16",
-      "sourceCheckedAt": "2026-12-16T03:47:15Z",
+      "sourceCheckedAt": "2026-12-16T18:59:08Z",
       "active": true,
       "url": "https://www.zooniverse.org/projects/md68135/notes-from-nature-southeastern-us-biodiversity",
       "tags": [
